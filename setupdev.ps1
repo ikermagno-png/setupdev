@@ -132,7 +132,7 @@ $profileDir = Split-Path $PROFILE
 New-Item -ItemType Directory -Force -Path $profileDir | Out-Null
 
 # URL do seu script no GitHub (troque pela sua URL real ou bit.ly)
-$scriptUrl = "https://raw.githubusercontent.com/SEU_USER/SEU_REPO/main/setupdev.ps1"
+$scriptUrl = "https://raw.githubusercontent.com/ikermagno-png/setupdev/refs/heads/main/setupdev.ps1"
 
 $profileContent = @"
 
